@@ -19,13 +19,12 @@ def load_bundle():
 
 @st.cache_data
 def load_test():
-    return pd.read_csv(r"C:\Users\gallo\OneDrive - rit.edu\Documents\Business Intelligence\Labs\data\test_predictions.csv")
-    
+    return pd.read_csv(HERE / "data" / "test_predictions.csv")
 
 
 @st.cache_data
 def load_train():
-    return pd.read_csv(r"C:\Users\gallo\OneDrive - rit.edu\Documents\Business Intelligence\Labs\data\train_situations.csv")
+    return pd.read_csv(HERE / "data" / "train_situations.csv")
 
 
 B = load_bundle()
