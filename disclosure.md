@@ -1,6 +1,6 @@
 Disclosure note
 
-What the agent did: Wrote the code
+What the agent did: Wrote the code and helped design the app. Also helped me figure out how to actually use github
 
 What I did: Made the decisions for the cost, split, what factors to include, and basically every other important decision.
 
