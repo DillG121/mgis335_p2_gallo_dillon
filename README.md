@@ -2,5 +2,4 @@
 
 One line: A predictive that tells a defensive coordinator, before each snap, how likely the offense is to pass, and what the cost of getting the call wrong would be.
 
-App Link:
-Video Link: 
+App Link: https://mgis335gallodillon.streamlit.app/
