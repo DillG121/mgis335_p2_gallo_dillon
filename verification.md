@@ -9,7 +9,7 @@ Two traced numbers
 Leakage check
 Most suspicious feature: 'posteam_spread' (with 'total_line'). It is game-level, so a model could use it and recognize a specific game or rather than the situation. I refit without both:
 
-	      | AUC | Log loss | Accuracy | Cost / 100 |
+| AUC | Log loss | Accuracy | Cost / 100 |
 
 With spread and total: 0.7715 | 0.5576 | 64.9% | 37.82 |
 Without: 0.7731 | 0.5574 | 65.0% | 37.71 |
