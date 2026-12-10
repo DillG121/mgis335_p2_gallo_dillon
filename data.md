@@ -1,10 +1,10 @@
 Data note
 
-Source: `pbp-2026.xlsb`, 2026 NFL regular season play-by-play, weeks 1–13 by NFLVerse.
+Source: 'pbp-2026.xlsb', 2026 NFL regular season play-by-play, weeks 1–13 by NFLVerse. I renamedit to play_by_play_2026.xlsb
 
 License: nflverse data is published under CC-BY 4.0 (attribution required). https://nflverse.nflverse.com/LICENSE.html
 
-How I got it: supplied as `pbp-2026.xlsb` (the repo copy) and as a CSV. The notebook reads `data/pbp-2026.csv` if present, otherwise the `.xlsb` through `pyxlsb`.
+How I got it: Downloaded as a csv from NFLVerse.
 
 Size: 33,450 total rows, 346 total columns. Note the majority of this data was not of use to me as many of the plays were things such as kickoffs and punts and many of the columns were for tracking the stats of specific players, recording jersey numbers for players, specific team stats, and other information that I didn't need
 
