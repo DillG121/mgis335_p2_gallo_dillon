@@ -184,6 +184,5 @@ with tab_limits:
     rng = pd.DataFrame([{"Input": k, "Min": v[0], "Max": v[1]} for k, v in R.items()])
     st.dataframe(rng, hide_index=True)
     st.markdown("**Do not use it for:** predicting a specific team's tendencies, scouting an opponent's scheme, "
-                "or any league/season other than the 2026 NFL regular season. It does not know the personnel, "
-                "formation or injuries, and it was trained on only six weeks of games.")
+                "or any league/season other than the 2026 NFL regular season. It does not know how specific teams or players play.")
     st.caption("Data: real 2026 NFL play-by-play, weeks 1–13 (nflverse / nflfastR format).")
