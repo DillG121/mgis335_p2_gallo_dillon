@@ -12,6 +12,7 @@ Most suspicious feature: 'posteam_spread' (with 'total_line'). It is game-level,
 | AUC | Log loss | Accuracy | Cost / 100 |
 
 With spread and total: 0.7715 | 0.5576 | 64.9% | 37.82 |
+
 Without: 0.7731 | 0.5574 | 65.0% | 37.71 |
 
 Interpretation: Nothing changed, and the score went up very slightly. The absence of a drop says the model was not leaning on them, not that they are proven safe. They don't seem to matter too much to the predictions so I just chose to keep them anyway.
